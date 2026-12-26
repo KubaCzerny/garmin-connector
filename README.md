@@ -1,4 +1,4 @@
-# Garmin skill for Claude Code
+# Garmin connector for Claude Code
 
 A [Claude Code](https://claude.com/claude-code) skill and a local MCP server that let Claude answer questions about your own Garmin Connect data: activities, sleep, HRV, Body Battery, stress, resting heart rate, steps, weight, VO2 max and more.
 
@@ -18,8 +18,8 @@ A [Claude Code](https://claude.com/claude-code) skill and a local MCP server tha
 Run these in PowerShell:
 
 ```powershell
-git clone https://github.com/KubaCzerny/garmin-skill.git
-cd garmin-skill\garmin-mcp
+git clone https://github.com/KubaCzerny/garmin-connector.git
+cd garmin-connector\garmin-mcp
 uv sync --no-dev
 uv run --no-dev garmin_key.py
 claude mcp add --scope user garmin "$PWD\.venv\Scripts\python.exe" "$PWD\garmin_mcp.py"
